@@ -1534,8 +1534,8 @@ dependencies = [
 
 [[package]]
 name = "progenitor"
-version = "0.17.0"
-source = "git+https://github.com/oxidecomputer/progenitor#182025b0d1855af5238dd0983d445ffa652580a7"
+version = "0.17.1"
+source = "git+https://github.com/oxidecomputer/progenitor#b84d4aa512aacd21800d1d47ae2e2495ac5ca12c"
 dependencies = [
  "progenitor-client",
  "progenitor-impl",
@@ -1544,8 +1544,8 @@ dependencies = [
 
 [[package]]
 name = "progenitor-client"
-version = "0.17.0"
-source = "git+https://github.com/oxidecomputer/progenitor#182025b0d1855af5238dd0983d445ffa652580a7"
+version = "0.17.1"
+source = "git+https://github.com/oxidecomputer/progenitor#b84d4aa512aacd21800d1d47ae2e2495ac5ca12c"
 dependencies = [
  "bytes",
  "futures-core",
@@ -1558,8 +1558,8 @@ dependencies = [
 
 [[package]]
 name = "progenitor-impl"
-version = "0.17.0"
-source = "git+https://github.com/oxidecomputer/progenitor#182025b0d1855af5238dd0983d445ffa652580a7"
+version = "0.17.1"
+source = "git+https://github.com/oxidecomputer/progenitor#b84d4aa512aacd21800d1d47ae2e2495ac5ca12c"
 dependencies = [
  "codespace",
  "heck",
@@ -1580,8 +1580,8 @@ dependencies = [
 
 [[package]]
 name = "progenitor-macro"
-version = "0.17.0"
-source = "git+https://github.com/oxidecomputer/progenitor#182025b0d1855af5238dd0983d445ffa652580a7"
+version = "0.17.1"
+source = "git+https://github.com/oxidecomputer/progenitor#b84d4aa512aacd21800d1d47ae2e2495ac5ca12c"
 dependencies = [
  "openapiv3",
  "proc-macro2",
